@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fitness Club - Premium Gym & Fitness Club</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">Fitness Club </div>
+    <ul class="nav-links">
+      <li><a onclick="scrollToSection('hero')">Home</a></li>
+      <li><a onclick="scrollToSection('facilities')">Facilities</a></li>
+      <li><a onclick="scrollToSection('services')">Services</a></li>
+      <li><a onclick="scrollToSection('membership')">Plans</a></li>
+      <li><a onclick="scrollToSection('contact')">Contact</a></li>
+    </ul>
+    <button class="cta-button" onclick="scrollToSection('membership')">JOIN NOW</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-tag">THE BEST FITNESS CLUB</div>
+      <h1>Work Hard To Get Better Life</h1>
+      <p>Transform your body and mind with our state-of-the-art facilities, expert trainers, and personalized fitness programs designed for your success.</p>
+      <div class="hero-buttons">
+        <button class="btn-primary" onclick="scrollToSection('membership')">GET STARTED</button>
+        <button class="btn-secondary">LEARN MORE</button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="gym.jpg" alt="Fitness trainer">
+    </div>
+  </section>
+
+  <!-- Facilities Section -->
+  <section class="facilities" id="facilities">
+    <h2 class="section-title">Our Facilities</h2>
+    <p class="section-subtitle">Experience world-class equipment and amenities designed for your fitness journey</p>
+    <div class="facilities-grid">
+      <div class="facility-card fade-in">
+        <div class="facility-icon">🏋️</div>
+        <h3>Weight Training</h3>
+        <p>Complete range of free weights, dumbbells, and strength training equipment</p>
+      </div>
+      <div class="facility-card fade-in">
+        <div class="facility-icon">🏃</div>
+        <h3>Cardio Zone</h3>
+        <p>Latest treadmills, ellipticals, and rowing machines with entertainment systems</p>
+      </div>
+      <div class="facility-card fade-in">
+        <div class="facility-icon">🧘</div>
+        <h3>Yoga & Flexibility</h3>
+        <p>Dedicated studio for yoga, pilates, and stretching classes</p>
+      </div>
+      <div class="facility-card fade-in">
+        <div class="facility-icon">🏊</div>
+        <h3>Swimming Pool</h3>
+        <p>Olympic-size pool with professional coaching and aqua fitness classes</p>
+      </div>
+      <div class="facility-card fade-in">
+        <div class="facility-icon">🧖</div>
+        <h3>Spa & Recovery</h3>
+        <p>Sauna, steam room, and massage therapy for post-workout recovery</p>
+      </div>
+      <div class="facility-card fade-in">
+        <div class="facility-icon">🍎</div>
+        <h3>Nutrition Center</h3>
+        <p>Professional nutritionists and healthy smoothie bar</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-subtitle">Comprehensive fitness solutions tailored to your goals</p>
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <h3>Personal Training</h3>
+        <p>One-on-one sessions with certified trainers to achieve your specific fitness goals</p>
+      </div>
+      <div class="service-card fade-in">
+        <h3>Group Classes</h3>
+        <p>High-energy group fitness classes including HIIT, Zumba, CrossFit, and more</p>
+      </div>
+      <div class="service-card fade-in">
+        <h3>Nutrition Coaching</h3>
+        <p>Personalized meal plans and dietary guidance from certified nutritionists</p>
+      </div>
+      <div class="service-card fade-in">
+        <h3>Body Composition</h3>
+        <p>Advanced body scanning and progress tracking with detailed analytics</p>
+      </div>
+      <div class="service-card fade-in">
+        <h3>Rehabilitation</h3>
+        <p>Physical therapy and injury recovery programs with specialized equipment</p>
+      </div>
+      <div class="service-card fade-in">
+        <h3>Corporate Wellness</h3>
+        <p>Customized fitness programs for companies and team building activities</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Membership Plans -->
+  <section class="membership" id="membership">
+    <h2 class="section-title">Membership Plans</h2>
+    <p class="section-subtitle">Choose the perfect plan for your fitness journey</p>
+    <div class="plans-grid">
+      <div class="plan-card fade-in">
+        <h3>Basic</h3>
+        <div class="plan-price">$29<span>/month</span></div>
+        <ul class="plan-features">
+          <li>Gym access 24/7</li>
+          <li>All equipment access</li>
+          <li>Locker room facilities</li>
+          <li>Basic fitness assessment</li>
+        </ul>
+        <button class="plan-button">SELECT PLAN</button>
+      </div>
+      <div class="plan-card featured fade-in">
+        <div class="plan-badge">MOST POPULAR</div>
+        <h3>Premium</h3>
+        <div class="plan-price">$59<span>/month</span></div>
+        <ul class="plan-features">
+          <li>Everything in Basic</li>
+          <li>Unlimited group classes</li>
+          <li>Personal training (4x/month)</li>
+          <li>Nutrition consultation</li>
+          <li>Priority booking</li>
+        </ul>
+        <button class="plan-button">SELECT PLAN</button>
+      </div>
+      <div class="plan-card fade-in">
+        <h3>Elite</h3>
+        <div class="plan-price">$99<span>/month</span></div>
+        <ul class="plan-features">
+          <li>Everything in Premium</li>
+          <li>Unlimited personal training</li>
+          <li>Spa & recovery access</li>
+          <li>Monthly body composition</li>
+          <li>VIP guest passes</li>
+        </ul>
+        <button class="plan-button">SELECT PLAN</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="membership" id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-subtitle">Have questions? We're here to help!</p>
+    <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+      <p style="color: var(--text-muted); margin-bottom: 2rem;">
+        📍 123 Fitness Street, Gym City, GC 12345<br>
+        📞 (555) 123-4567<br>
+        📧 info@fitlife.com
+      </p>
+      <button class="btn-primary" onclick="alert('Contact form would open here')">SEND MESSAGE</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 FitLife Gym. All rights reserved.</p>
+    <div class="social-links">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
